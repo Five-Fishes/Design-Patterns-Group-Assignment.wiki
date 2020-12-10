@@ -1,16 +1,16 @@
 # Combined
-<a href="https://drive.google.com/file/d/1-JsPlhaIF-t8sCcJ6ka_p9XrAy5_3cXZ/view?usp=sharing">
+<a href="https://drive.google.com/file/d/1leKx_fr6hBTj6nAbBtUfPWLYdx39zMg4/view?usp=sharing">
 
-![UML Class Diagram](https://user-images.githubusercontent.com/55844389/101737270-996c1180-3aff-11eb-91e7-ff9cb08a9407.png)
+![UML Class Diagram](https://user-images.githubusercontent.com/55844389/101787856-832f7700-3b3a-11eb-8aeb-33bca26ed42e.png)
 </a>
 
 # Abstract Factory
 ![Abstract Factory](https://lh3.googleusercontent.com/DVFzyOKxyvf_NsyyuAIiP1sG3XM5_C-H-BuwHFjOTWlFF-k8fwMt9vqNnj0bQk5W0Zt_Atk1Zmq75ahRaPAS86tYrr7odiZSBg1A79bl8HY_NZ8SttK4Gzd-ooucmiOjHiup_Wltap5LW7TLClwwkLfj1SoHOeO_9ec6n97ZFsNEhxeBoyXoDC2_h3Zp3UB3xsxvs8j3b1APzc3LUKezgr_avkGMw09fdieEvAp3vOPIHQTvBkYW2WEqhkjW3KxlcGYS_xQVAwk8NrhWNvAnNBiSdfqFG-HxJjTNgI7-vJgS6D6N7u3ZcbPeih_2xSxdPAh4hk0N2ihCx--ZVLBk3Ksh54W_Aj_JRxykE328MSAOgfECLuvLbrJ0x1FeOvMFbI1gQPG1gucfSOKaxksrZGsr4VX4lIQnu5SxlGsKpusR8_kS4UtdJX7xl9br47eSibd4E0t4O5siMhGlz_ePqDsveNz-BNxth7GeqQlGqs_roUkvKCr4WNB7DbZiopZWUvNUT8j24-EmQYmYrzY5ruJnxkf0kt6bUqCqy_jWYtN39w43H0C-pjAmkab3k1Sv36QDBxaJSFpnFzkm0G3AL4xKB10L0u3QTccsLJYrBvGr0lk5rpmyDaYbmyHGUjniVIlz21oKtPbmyxSHacawM3CkXbfhBNZmXFi88CX4YTM8WCeRBgijanrIsRvfkQ=w1020-h847-no?authuser=0)
 
 # Decorator
-<a href="https://drive.google.com/file/d/1Np-pz-MkyF1Tg1DIcFuqwEWcUhsCVQDW/view?usp=sharing">
+<a href="https://drive.google.com/file/d/1_wOLGX0ovulwkp-kDBSljirjNWSfzxF-/view?usp=sharing">
 
-![Decorator](https://user-images.githubusercontent.com/55844389/101738824-aee23b00-3b01-11eb-8849-6e94debc2382.png)
+![Decorator](https://user-images.githubusercontent.com/55844389/101787880-89bdee80-3b3a-11eb-809d-406db0e978f5.png)
 </a>
 
 
